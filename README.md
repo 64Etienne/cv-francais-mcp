@@ -36,7 +36,7 @@ Sources relues le 4 décembre 2026.
 
 ## Vos données
 
-La relecture ne garde rien. Quand un CV est créé, son contenu est gardé 7 jours sur elitetalents.fr, à une adresse impossible à deviner, le temps de télécharger le PDF ; il est ensuite effacé. Le connecteur ne demande ni date de naissance, ni situation de famille, ni numéro de sécurité sociale. Politique de confidentialité : <https://elitetalents.fr/legal/confidentialite>.
+La relecture ne garde rien. Quand un CV est créé, son contenu est gardé 7 jours au plus sur elitetalents.fr, à une adresse impossible à deviner, le temps de télécharger le PDF ; il est ensuite effacé. Le connecteur ne demande ni date de naissance, ni situation de famille, ni numéro de sécurité sociale. Politique de confidentialité : <https://elitetalents.fr/legal/confidentialite>.
 
 ## Qui le publie
 
