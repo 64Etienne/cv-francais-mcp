@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cv-francais": {
+      "type": "http",
+      "url": "https://elitetalents.fr/api/mcp/cv"
+    }
+  }
+}

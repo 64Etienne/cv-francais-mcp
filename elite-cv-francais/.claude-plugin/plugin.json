@@ -1,0 +1,26 @@
+{
+  "name": "elite-cv-francais",
+  "displayName": "CV français (Elite)",
+  "version": "1.0.0",
+  "description": "Write a CV that follows French hiring conventions: sourced rules, a privacy and quality check of an existing CV, and a one-page PDF with real text. Free, no account.",
+  "author": {
+    "name": "Elite Talents",
+    "url": "https://elitetalents.fr"
+  },
+  "homepage": "https://elitetalents.fr/connecteur-cv-francais",
+  "documentationUrl": "https://elitetalents.fr/connecteur-cv-francais",
+  "supportUrl": "https://elitetalents.fr/contact",
+  "privacyPolicyUrl": "https://elitetalents.fr/legal/confidentialite",
+  "repository": "https://github.com/64Etienne/cv-francais-mcp",
+  "license": "MIT",
+  "keywords": [
+    "cv",
+    "resume",
+    "france",
+    "french",
+    "job-application",
+    "internship",
+    "apprenticeship",
+    "alternance"
+  ]
+}
