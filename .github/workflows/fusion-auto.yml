@@ -1,0 +1,25 @@
+# Fusion automatique des PR qui portent l'étiquette « fusion-auto », ouvertes depuis ce dépôt (jamais depuis une copie extérieure).
+# Sans l'étiquette, ou en brouillon, rien n'est fusionné. Le robot n'exécute aucun code de la PR : il n'utilise que son numéro.
+# Une PR qui modifie un robot (.github/workflows) ne peut pas être fusionnée par ce jeton : elle se fusionne à la main.
+name: Fusion automatique
+on:
+  pull_request:
+    types: [opened, reopened, labeled, synchronize, ready_for_review]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: fusion-auto-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  fusionner:
+    if: contains(github.event.pull_request.labels.*.name, 'fusion-auto') && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: fusion
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: gh pr merge "$PR" --merge --match-head-commit "$SHA" --repo "$GITHUB_REPOSITORY"
